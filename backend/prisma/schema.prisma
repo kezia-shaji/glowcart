@@ -1,0 +1,19 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Models will be implemented in later phases.
+// Added a placeholder model to satisfy Prisma's requirement for generation.
+model ScaffoldingPlaceholder {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+}
+
